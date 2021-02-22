@@ -10,7 +10,7 @@ I recommend using some form docker.
 
 ## Running a local SolrCloud with docker
 
-See [Docker Solr](running_solr-singlenode_docker)
+See [Docker Solr](Single-Node-Solr-With-Docker)
 
 ## Running a docker-compose stack
 
