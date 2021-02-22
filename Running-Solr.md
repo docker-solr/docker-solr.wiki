@@ -1,6 +1,6 @@
 # How to run solr locally
 
-There are multiple ways to run solr, here are some examples
+There are multiple ways to run solr and discovery-engine-collections, here are some examples
 
 - locally install solr
 - docker
