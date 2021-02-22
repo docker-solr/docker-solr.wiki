@@ -2,7 +2,7 @@
 
 First up, run solr
 
-```
+```bash
 docker run --name solr_demo  -p 8983:8983 solr:8 solr start -c -f
 ```
 That runs Solr in SolrCloud mode with a single Solr and an embedded zookeeper.
@@ -13,7 +13,7 @@ You can access it via http://localhost:8983/solr/
 Modern versions of solr have a largely pointless security process that prevents us easily using it.
 For discovery-engine-collections to be able to upload new collections, we need to add a security file.
 
-```
+```bash
 docker exec solr_demo /opt/solr/server/scripts/cloud-scripts/zkcli.sh -zkhost localhost:9983 -cmd put /security.json <<EOF
 {
   "authentication": {
@@ -35,3 +35,13 @@ EOF
 ```
 
 The above command, if copied precisely, will create a solr user with the password "solr", which will allow discovery-engine-collections the ability to upload configsets.
+
+# Create collections
+
+Now we can create collections by specifying the `SOLR_HOST`
+
+```bash
+SOLR_HOST=http://localhost:8983 npm run createCollections
+```
+
+You may want to only create a subset of the collections by modifying collections.js or supplying your own collections.js file.
