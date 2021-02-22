@@ -2,7 +2,7 @@
 
 There are multiple ways to run solr and discovery-engine-collections, here are some examples
 
-- locally install solr
+- locally installed solr
 - docker
 - docker compose
 
