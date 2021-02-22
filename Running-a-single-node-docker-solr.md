@@ -1,0 +1,1 @@
+Running a single node SolrCloud instance with docker
