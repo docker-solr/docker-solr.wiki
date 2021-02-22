@@ -1,3 +1,8 @@
+# Before getting started
+
+This guide assumes some basic knowledge of docker.
+See https://docs.docker.com/get-started/ which may help get started running containers.
+
 # Run solr
 
 First up, run solr
